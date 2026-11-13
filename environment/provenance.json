@@ -1,0 +1,30 @@
+{
+  "status": "historical_reference_only_no_new_runtime_validation",
+  "records": [
+    {
+      "historical_source_relative_to_parent": "vcd_small_case/artifacts/requirements.lock.txt",
+      "repository_copy": "environment/requirements.linux-cu118.lock.txt",
+      "sha256": "182162dc561352a18a4fff090f91ee0bea2da5645570446685b060e05c44f60c"
+    },
+    {
+      "historical_source_relative_to_parent": "vcd_small_case/scripts/constraints.txt",
+      "repository_copy": "environment/constraints.txt",
+      "sha256": "af937adfd6c287bfea2ab54af78beef6288abec055b8294fb3f0be756d918d49"
+    },
+    {
+      "historical_source_relative_to_parent": "vcd_small_case/artifacts/source_revision.json",
+      "repository_copy": "environment/reference_manifests/source_revision.json",
+      "sha256": "c4430a206d80f8c41c095da676e68d98d4f0133bd923402522cd86fe44aff4d1"
+    },
+    {
+      "historical_source_relative_to_parent": "vcd_small_case/artifacts/model_manifests/llava.json",
+      "repository_copy": "environment/reference_manifests/llava.json",
+      "sha256": "d129fe269bd1307eeb982efc98b8c44a14e750be8068d784f4a75db237a696f3"
+    },
+    {
+      "historical_source_relative_to_parent": "vcd_small_case/artifacts/model_manifests/clip.json",
+      "repository_copy": "environment/reference_manifests/clip.json",
+      "sha256": "2a643655f4a5100911fd7fe5f9158305a16caf199caf5b46caa31d802914eb07"
+    }
+  ]
+}

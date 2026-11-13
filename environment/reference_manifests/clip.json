@@ -1,0 +1,24 @@
+{
+  "repo": "openai/clip-vit-large-patch14-336",
+  "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 4757,
+      "sha256": "51b1c14aabcdf639c4a0370eeda1010b773bbe1df78319c7d0f5882c22ac0ac0",
+      "download_source": "SHA256-verified mirror; expected hashes from official Hugging Face metadata"
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 316,
+      "sha256": "d253881f65322dc546df59cf925a408e5538b8ecb5a1b496cdd36af9992686d4",
+      "download_source": "SHA256-verified mirror; expected hashes from official Hugging Face metadata"
+    },
+    {
+      "file": "pytorch_model.bin",
+      "bytes": 1711974081,
+      "sha256": "c6032c2e0caae3dc2d4fba35535fa6307dbb49df59c7e182b1bc4b3329b81801",
+      "download_source": "SHA256-verified mirror; expected hashes from official Hugging Face metadata"
+    }
+  ]
+}
